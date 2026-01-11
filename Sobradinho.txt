@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobradinho Esporte Clube | O Leão da Serra</title>
+    <style>
+        /* --- RESET E ESTILOS GERAIS --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary-color: #000000; /* Preto */
+            --secondary-color: #c59d3f; /* Dourado/Bronze do Logo */
+            --text-light: #f4f4f4;
+            --text-dark: #333;
+            --white: #ffffff;
+        }
+
+        body {
+            background-color: var(--text-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: 0.3s;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* --- HEADER --- */
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid var(--secondary-color);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-container img {
+            height: 60px; /* Ajuste conforme necessário */
+        }
+
+        .logo-text h1 {
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .logo-text span {
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+            display: block;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://upload.wikimedia.org/wikipedia/commons/e/e4/Est%C3%A1dio_Augustinho_Lima_%28Sobradinho%29.jpg'); /* Foto genérica do estádio ou torcida */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding-top: 80px;
+        }
+
+        .hero h2 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px #000;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            color: var(--secondary-color);
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            font-weight: bold;
+            border-radius: 5px;
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            background-color: #fff;
+            color: #000;
+        }
+
+        /* --- HISTÓRIA (Foco Principal) --- */
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            display: inline-block;
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 10px;
+        }
+
+        .history {
+            padding: 5rem 10%;
+            background-color: var(--white);
+        }
+
+        .history-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: flex-start;
+        }
+
+        .history-text {
+            flex: 1;
+            min-width: 300px;
+            text-align: justify;
+        }
+
+        .history-text p {
+            margin-bottom: 15px;
+        }
+
+        .history-highlight {
+            background-color: var(--primary-color);
+            color: var(--secondary-color);
+            padding: 2rem;
+            flex: 0 0 300px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .history-highlight h3 {
+            margin-bottom: 1rem;
+            border-bottom: 1px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .history-highlight li {
+            margin-bottom: 0.8rem;
+            font-size: 0.95rem;
+        }
+
+        /* --- TITULOS --- */
+        .titles {
+            padding: 4rem 10%;
+            background-color: #f0f0f0;
+            text-align: center;
+        }
+
+        .titles-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .trophy-card {
+            background: var(--white);
+            padding: 2rem;
+            width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-top: 5px solid var(--secondary-color);
+        }
+
+        .trophy-card h3 {
+            font-size: 3rem;
+            color: var(--primary-color);
+        }
+
+        .trophy-card p {
+            color: #666;
+            font-weight: bold;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 3rem 5%;
+            text-align: center;
+            margin-top: auto;
+        }
+
+        .footer-content p {
+            margin-bottom: 1rem;
+            color: #ccc;
+        }
+        
+        .social-links {
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            margin: 0 10px;
+            color: var(--secondary-color);
+        }
+
+        /* --- MOBILE --- */
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 2.5rem; }
+            .history-content { flex-direction: column; }
+            .history-highlight { width: 100%; }
+            nav ul { display: none; } /* Simplificação para mobile */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="logo.png" alt="Escudo Sobradinho EC">
+            <div class="logo-text">
+                <h1>Sobradinho</h1>
+                <span>Esporte Clube</span>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#historia">História</a></li>
+                <li><a href="#titulos">Títulos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>O Leão da Serra</h2>
+        <p>Tradição, Raça e Orgulho do Distrito Federal</p>
+        <a href="#historia" class="btn">Conheça Nossa História</a>
+    </section>
+
+    <section id="historia" class="history">
+        <div class="section-title">
+            <h2>Nossa História</h2>
+        </div>
+        
+        <div class="history-content">
+            <div class="history-text">
+                <p><strong>A Fundação:</strong> O Sobradinho Esporte Clube foi fundado em 1º de janeiro de 1975. Nascido da paixão da comunidade local, o clube rapidamente se tornou um símbolo de identidade para a região administrativa de Sobradinho, no Distrito Federal.</p>
+
+                <p><strong>A Década de Ouro:</strong> A década de 80 marcou a ascensão do Leão da Serra. Com um time aguerrido e o apoio incondicional da torcida no Estádio Augustinho Lima, o clube conquistou seus primeiros títulos estaduais. O bicampeonato em 1985 e 1986 colocou o Sobradinho definitivamente no mapa do futebol brasileiro, disputando a Série A do Campeonato Brasileiro em 1986.</p>
+
+                <p><strong>O Renascimento (2018):</strong> Após anos de luta, 2018 foi um ano mágico. O Sobradinho voltou a rugir alto e conquistou o Tricampeonato Candango, vencendo o arquirrival Brasiliense nos pênaltis em uma final emocionante no Mané Garrincha. Esse título garantiu ao clube o retorno às competições nacionais como a Copa do Brasil e a Série D.</p>
+
+                <p>Hoje, o Sobradinho Esporte Clube segue sua trajetória com o objetivo de revelar novos talentos e manter viva a chama do futebol raiz do Distrito Federal.</p>
+            </div>
+
+            <div class="history-highlight">
+                <h3>Identidade</h3>
+                <ul>
+                    <li><strong>Alcunha:</strong> O Leão da Serra</li>
+                    <li><strong>Fundação:</strong> 01/01/1975</li>
+                    <li><strong>Estádio:</strong> Augustinho Lima</li>
+                    <li><strong>Cores:</strong> Preto e Branco (Tradicional) / Preto e Dourado (Moderno)</li>
+                    <li><strong>Mascote:</strong> Leão</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="titulos" class="titles">
+        <div class="section-title">
+            <h2>Galeria de Troféus</h2>
+        </div>
+        <div class="titles-grid">
+            <div class="trophy-card">
+                <h3>3x</h3>
+                <p>Campeão Candango<br>(1ª Divisão)</p>
+                <small>1985, 1986, 2018</small>
+            </div>
+            <div class="trophy-card">
+                <h3>2x</h3>
+                <p>Campeão Candango<br>(2ª Divisão)</p>
+                <small>1960*, 2003</small>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <div class="footer-content">
+            <div class="logo-text" style="margin-bottom: 20px;">
+                <h1 style="color: var(--secondary-color);">Sobradinho E.C.</h1>
+            </div>
+            <p>Estádio Augustinho Lima - Sobradinho, DF</p>
+            <p>&copy; 2026 Sobradinho Esporte Clube. Todos os direitos reservados.</p>
+            
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

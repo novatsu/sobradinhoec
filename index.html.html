@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobradinho Esporte Clube | Site Oficial</title>
+
+    <meta name="description" content="Site oficial do Sobradinho Esporte Clube. Fundado em 1975, tricampeão candango. O Leão da Serra do Distrito Federal." />
+    <meta name="keywords" content="Sobradinho EC, Futebol DF, Candango, Leão da Serra, Sobradinho Futebol" />
+    <meta property="og:title" content="Sobradinho Esporte Clube" />
+    <meta property="og:description" content="O Leão da Serra do Distrito Federal. Fundado em 1975." />
+    <meta property="og:image" content="logo.png" />
+    <meta property="og:type" content="website" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'leao-gold': '#D4AF37', /* Dourado Oficial */
+                        'leao-dark': '#0b0b0b',
+                        'leao-gray': '#1f1f1f'
+                    },
+                    fontFamily: {
+                        display: ['Oswald', 'sans-serif'],
+                        body: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-nav { background: rgba(10, 10, 10, 0.95); backdrop-filter: blur(10px); }
+        .text-shadow { text-shadow: 2px 2px 4px rgba(0,0,0,0.9); }
+        /* Gradiente ajustado para ser mais forte na base */
+        .overlay-gradient { background: linear-gradient(to top, rgba(0,0,0,1) 0%, rgba(0,0,0,0.6) 40%, rgba(0,0,0,0) 100%); }
+        
+        .swiper-button-next, .swiper-button-prev { color: #D4AF37 !important; text-shadow: 0 2px 5px black; }
+        .swiper-pagination-bullet-active { background-color: #D4AF37 !important; }
+    </style>
+</head>
+
+<body class="bg-leao-dark text-white font-body overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 glass-nav border-b border-leao-gold/20 transition-all duration-300">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-3 group">
+                <img src="logo.png" alt="Sobradinho EC" class="h-12 w-auto drop-shadow-md group-hover:scale-110 transition-transform">
+                <div class="hidden md:block">
+                    <h1 class="font-display font-bold text-xl tracking-wider text-white">SOBRADINHO</h1>
+                    <span class="text-xs text-leao-gold font-bold tracking-[0.3em]">ESPORTE CLUBE</span>
+                </div>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 font-display uppercase text-sm tracking-wide font-bold">
+                <a href="#inicio" class="hover:text-leao-gold transition-colors">Início</a>
+                <a href="#elenco" class="hover:text-leao-gold transition-colors">Elenco</a>
+                <a href="#historia" class="hover:text-leao-gold transition-colors">História</a>
+                <a href="#socio" class="bg-leao-gold text-black px-6 py-2 rounded skew-x-[-10deg] hover:bg-white hover:scale-105 transition-all shadow-lg shadow-leao-gold/20">
+                    <span class="skew-x-[10deg] block">Seja Sócio</span>
+                </a>
+            </div>
+
+            <button class="md:hidden text-2xl text-leao-gold"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <header id="inicio" class="relative bg-black h-screen pt-16">
+        <div class="swiper main-gallery h-full w-full">
+            <div class="swiper-wrapper">
+                
+                <div class="swiper-slide relative flex items-center justify-center bg-black">
+                    <img src="banner_estadio.png" class="w-full h-full object-contain md:object-cover" alt="Estádio Augustinho Lima">
+                    <div class="absolute inset-0 overlay-gradient flex flex-col justify-end pb-20 md:pb-40 px-6 text-center md:text-left md:px-20 pointer-events-none">
+                        <h2 class="text-leao-gold font-display text-4xl md:text-7xl font-bold mb-2 uppercase text-shadow" data-aos="fade-up">A Toca do Leão</h2>
+                        <p class="text-gray-200 text-lg md:text-2xl max-w-2xl text-shadow" data-aos="fade-up" data-aos-delay="100">Estádio Augustinho Lima. Onde a história é escrita.</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide relative flex items-center justify-center bg-black">
+                    <img src="banner_time85.png" class="w-full h-full object-contain" alt="Time 1985">
+                    <div class="absolute inset-0 overlay-gradient flex flex-col justify-end pb-20 md:pb-40 px-6 text-center md:text-left md:px-20 pointer-events-none">
+                        <h2 class="text-leao-gold font-display text-4xl md:text-7xl font-bold mb-2 uppercase text-shadow">1985: A Glória</h2>
+                        <p class="text-gray-200 text-lg md:text-2xl max-w-2xl text-shadow">O lendário esquadrão Bicampeão Candango.</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide relative flex items-center justify-center bg-black">
+                    <img src="banner_time86.png" class="w-full h-full object-contain" alt="Time 1986">
+                    <div class="absolute inset-0 overlay-gradient flex flex-col justify-end pb-20 md:pb-40 px-6 text-center md:text-left md:px-20 pointer-events-none">
+                        <h2 class="text-leao-gold font-display text-4xl md:text-7xl font-bold mb-2 uppercase text-shadow">Elite Nacional</h2>
+                        <p class="text-gray-200 text-lg md:text-2xl max-w-2xl text-shadow">1986: O ano em que o Brasil conheceu o Sobradinho na Série A.</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide relative flex items-center justify-center bg-black">
+                    <img src="banner_time2018.png" class="w-full h-full object-contain" alt="Time 2018">
+                    <div class="absolute inset-0 overlay-gradient flex flex-col justify-end pb-20 md:pb-40 px-6 text-center md:text-left md:px-20 pointer-events-none">
+                        <h2 class="text-leao-gold font-display text-4xl md:text-7xl font-bold mb-2 uppercase text-shadow">O Tri no Mané</h2>
+                        <p class="text-gray-200 text-lg md:text-2xl max-w-2xl text-shadow">2018: A conquista inesquecível do Tricampeonato.</p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="swiper-button-next hidden md:flex"></div>
+            <div class="swiper-button-prev hidden md:flex"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </header>
+
+    <div class="relative mt-6 md:-mt-24 z-20 container mx-auto px-4 mb-20">
+        <div class="bg-leao-gray border-t-4 border-leao-gold rounded-lg shadow-2xl p-6 flex flex-col md:flex-row items-center justify-between gap-6" data-aos="fade-up">
+            <div class="flex flex-col items-center flex-1">
+                <img src="logo.png" class="h-20 w-auto mb-2 drop-shadow-lg">
+                <h3 class="font-display text-2xl font-bold tracking-widest">SOBRADINHO</h3>
+            </div>
+            <div class="flex flex-col items-center text-center flex-1">
+                <span class="bg-black text-white px-3 py-1 text-xs font-bold uppercase rounded tracking-widest mb-3">Próximo Jogo</span>
+                <div class="text-5xl font-display font-bold text-leao-gold mb-1">VS</div>
+                <div class="text-gray-400 text-sm font-semibold uppercase tracking-wide">
+                    <i class="fa-regular fa-calendar mr-1"></i> DOM 16:00 <span class="mx-2">|</span> <i class="fa-solid fa-location-dot mr-1"></i> Augustinho Lima
+                </div>
+            </div>
+            <div class="flex flex-col items-center flex-1 opacity-60">
+                <div class="h-20 w-20 bg-zinc-800 rounded-full flex items-center justify-center mb-2"><i class="fa-solid fa-shield text-4xl text-zinc-600"></i></div>
+                <h3 class="font-display text-2xl font-bold tracking-widest">VISITANTE</h3>
+            </div>
+        </div>
+    </div>
+
+    <section class="container mx-auto px-6 mb-20">
+        <h2 class="font-display text-4xl text-leao-gold mb-8 border-l-4 border-leao-gold pl-4">Últimas do Leão</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <article class="bg-leao-gray group cursor-pointer hover:-translate-y-2 transition duration-300">
+                <div class="h-48 bg-zinc-800 overflow-hidden">
+                    <img src="https://via.placeholder.com/400x300/333/D4AF37?text=Noticia+1" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-leao-gold text-xs font-bold uppercase">Campeonato</span>
+                    <h3 class="font-display text-xl font-bold mt-2 mb-2 group-hover:text-leao-gold transition">Preparação intensa para a estreia</h3>
+                    <p class="text-gray-400 text-sm">O elenco se reapresentou hoje no Augustinho Lima visando a temporada 2026.</p>
+                </div>
+            </article>
+
+            <article class="bg-leao-gray group cursor-pointer hover:-translate-y-2 transition duration-300">
+                <div class="h-48 bg-zinc-800 overflow-hidden">
+                    <img src="https://via.placeholder.com/400x300/333/D4AF37?text=Noticia+2" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-leao-gold text-xs font-bold uppercase">Sócio</span>
+                    <h3 class="font-display text-xl font-bold mt-2 mb-2 group-hover:text-leao-gold transition">Seja Sócio e ganhe camisa oficial</h3>
+                    <p class="text-gray-400 text-sm">Nova campanha de sócio torcedor traz benefícios exclusivos para a arquibancada.</p>
+                </div>
+            </article>
+
+            <article class="bg-leao-gray group cursor-pointer hover:-translate-y-2 transition duration-300">
+                <div class="h-48 bg-zinc-800 overflow-hidden">
+                    <img src="https://via.placeholder.com/400x300/333/D4AF37?text=Noticia+3" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-leao-gold text-xs font-bold uppercase">Clube</span>
+                    <h3 class="font-display text-xl font-bold mt-2 mb-2 group-hover:text-leao-gold transition">Reforma no gramado concluída</h3>
+                    <p class="text-gray-400 text-sm">Estádio está pronto para receber os jogos do Candangão com tapete novo.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="elenco" class="bg-leao-gray py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="font-display text-4xl text-white">Nosso Elenco</h2>
+                <div class="w-20 h-1 bg-leao-gold mx-auto mt-4"></div>
+                <p class="text-gray-400 mt-4">Acompanhe quem defende as nossas cores.</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="group relative bg-black rounded-lg overflow-hidden">
+                    <div class="aspect-[3/4] bg-zinc-800 flex items-center justify-center">
+                        <i class="fa-solid fa-user text-6xl text-zinc-700"></i>
+                        </div>
+                    <div class="absolute bottom-0 w-full bg-gradient-to-t from-black to-transparent p-4 pt-10">
+                        <p class="text-leao-gold text-xs font-bold uppercase">Goleiro</p>
+                        <h3 class="text-white font-display text-xl uppercase font-bold">Nome</h3>
+                    </div>
+                </div>
+                <div class="group relative bg-black rounded-lg overflow-hidden">
+                    <div class="aspect-[3/4] bg-zinc-800 flex items-center justify-center">
+                        <i class="fa-solid fa-user text-6xl text-zinc-700"></i>
+                    </div>
+                    <div class="absolute bottom-0 w-full bg-gradient-to-t from-black to-transparent p-4 pt-10">
+                        <p class="text-leao-gold text-xs font-bold uppercase">Zagueiro</p>
+                        <h3 class="text-white font-display text-xl uppercase font-bold">Nome</h3>
+                    </div>
+                </div>
+                <div class="group relative bg-black rounded-lg overflow-hidden">
+                    <div class="aspect-[3/4] bg-zinc-800 flex items-center justify-center">
+                        <i class="fa-solid fa-user text-6xl text-zinc-700"></i>
+                    </div>
+                    <div class="absolute bottom-0 w-full bg-gradient-to-t from-black to-transparent p-4 pt-10">
+                        <p class="text-leao-gold text-xs font-bold uppercase">Meia</p>
+                        <h3 class="text-white font-display text-xl uppercase font-bold">Nome</h3>
+                    </div>
+                </div>
+                <div class="group relative bg-black rounded-lg overflow-hidden">
+                    <div class="aspect-[3/4] bg-zinc-800 flex items-center justify-center">
+                        <i class="fa-solid fa-user text-6xl text-zinc-700"></i>
+                    </div>
+                    <div class="absolute bottom-0 w-full bg-gradient-to-t from-black to-transparent p-4 pt-10">
+                        <p class="text-leao-gold text-xs font-bold uppercase">Atacante</p>
+                        <h3 class="text-white font-display text-xl uppercase font-bold">Nome</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="socio" class="bg-leao-gold py-20 text-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
+        <div class="relative z-10 px-4">
+            <h2 class="font-display text-5xl text-black font-bold mb-4 uppercase">Seja Sócio Leão</h2>
+            <p class="text-black/80 text-xl max-w-2xl mx-auto mb-8 font-medium">Faça parte da alcateia e tenha acesso exclusivo a ingressos, camisas e experiências.</p>
+            <button class="bg-black text-white px-10 py-4 font-display font-bold text-xl uppercase tracking-wider hover:scale-105 transition transform shadow-2xl">
+                Assinar Agora
+            </button>
+        </div>
+    </section>
+
+    <footer class="bg-black py-12 border-t border-zinc-900">
+        <div class="container mx-auto px-6 text-center">
+            <img src="logo.png" class="h-16 w-auto mx-auto mb-6 grayscale hover:grayscale-0 transition duration-500">
+            <p class="text-gray-500 text-sm mb-6">&copy; 2026 Sobradinho Esporte Clube. Todos os direitos reservados.</p>
+            
+            <div class="flex justify-center gap-6 text-2xl">
+                <a href="https://www.instagram.com/sobradinhoecoficial/" target="_blank" class="text-gray-400 hover:text-leao-gold transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://facebook.com/sobradinhoec" target="_blank" class="text-gray-400 hover:text-leao-gold transition"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://twitter.com/SobradinhoEC" target="_blank" class="text-gray-400 hover:text-leao-gold transition"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.youtube.com/@sobradinhoesporteclube" target="_blank" class="text-gray-400 hover:text-leao-gold transition"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        // Iniciar Animações
+        AOS.init({ once: true, offset: 50 });
+
+        // Configuração do Carrossel (Swiper)
+        var swiper = new Swiper(".main-gallery", {
+            slidesPerView: 1,
+            loop: true,
+            effect: "fade", // Efeito de transição suave
+            fadeEffect: { crossFade: true },
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+
+        // Navbar muda de cor ao rolar
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-black', 'shadow-lg');
+            } else {
+                nav.classList.remove('bg-black', 'shadow-lg');
+            }
+        });
+    </script>
+
+</body>
+</html>
